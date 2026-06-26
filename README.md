@@ -1,8 +1,6 @@
-# ej2-react-scheduler
+# React Scheduler Application with Globalization using Syncfusion EJ2
 
-## Overview
-
-A professional React-based scheduler application built with Syncfusion EJ2 components, featuring robust globalization support for international audiences. This project demonstrates how to integrate the powerful Syncfusion Scheduler component into a React application with TypeScript support, delivering a feature-rich event management system with multilingual capabilities.
+A professional React-based application built with the [React Scheduler](https://www.syncfusion.com/react-components/react-scheduler), featuring robust globalization support for international audiences. This project demonstrates how to integrate the React Scheduler component into a TypeScript-based React application, delivering a feature-rich event and appointment management system with multilingual capabilities.
 
 ## Features
 
@@ -19,7 +17,6 @@ Before running this project, ensure you have:
 
 - **Node.js** (v12 or higher)
 - **npm** (v6 or higher)
-- Basic knowledge of React and TypeScript
 
 ## Installation
 
